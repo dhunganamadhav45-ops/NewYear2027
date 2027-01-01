@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy New Year 2027, MissNepal ❤️</title>
+  <meta name="description" content="A little New Year love letter made just for Asmi Nepal." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=DM+Sans:wght@300;400;500&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Ambient Sparkling Sky & Floating Hearts Canvas -->
+  <canvas id="sky-canvas" aria-hidden="true"></canvas>
+
+  <!-- Vibrant Soft Pink Ambient Glows -->
+  <div class="ambient-glow glow-one" aria-hidden="true"></div>
+  <div class="ambient-glow glow-two" aria-hidden="true"></div>
+  <div class="ambient-glow glow-three" aria-hidden="true"></div>
+
+  <!-- Minimal Progress Nav Dots -->
+  <nav class="chapter-nav" aria-label="Love letter sections">
+    <a href="#welcome" class="chapter-dot active" data-section="welcome" title="Welcome" aria-label="Welcome"></a>
+    <a href="#message" class="chapter-dot" data-section="message" title="Special Message" aria-label="Special Message"></a>
+    <a href="#distance" class="chapter-dot" data-section="distance" title="Across the Miles" aria-label="Across the Miles"></a>
+    <a href="#memories" class="chapter-dot" data-section="memories" title="Our Memory" aria-label="Our Memory"></a>
+    <a href="#reasons" class="chapter-dot" data-section="reasons" title="Why I Love You" aria-label="Why I Love You"></a>
+    <a href="#wishes" class="chapter-dot" data-section="wishes" title="My Wishes" aria-label="My Wishes"></a>
+    <a href="#promise" class="chapter-dot" data-section="promise" title="My Promise" aria-label="My Promise"></a>
+    <a href="#ending" class="chapter-dot" data-section="ending" title="Forever Yours" aria-label="Forever Yours"></a>
+  </nav>
+
+  <main>
+    <!-- 1. Stylish Welcome Section with Featured Photo -->
+    <section id="welcome" class="hero section">
+      <div class="container hero-grid reveal is-visible">
+        <div class="hero-content">
+          <p class="eyebrow">For Asmi Nepal &middot; 2027</p>
+          <h1 class="hero-title">
+            Happy New Year 2027,<br />
+            <span class="script-accent">MissNepal</span> <span class="heart-beat" aria-label="heart">❤️</span>
+          </h1>
+          <p class="hero-subtitle">
+            Across every mile and busy day, you’re still my favourite part of the year.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#message" class="btn-primary">Read My Note</a>
+            <button type="button" id="hero-sparkle-btn" class="btn-ghost">
+              <span class="sparkle-icon" aria-hidden="true">✦</span>
+              Make a Wish
+            </button>
+          </div>
+        </div>
+
+        <!-- Photo 1: Stylish Romantic Arch Frame (replace images/memory-1.jpg with your photo) -->
+        <div class="hero-photo-stage">
+          <span class="hero-sparkle spark-a" aria-hidden="true">✦</span>
+          <span class="hero-sparkle spark-b" aria-hidden="true">✧</span>
+          <div class="hero-arch-frame">
+            <img src="images/memory-1.PNG" alt="Our favourite moment together" />
+          </div>
+          <div class="hero-photo-badge">
+            <span>♥</span> My Favourite Person
+          </div>
+        </div>
+      </div>
+
+      <a href="#message" class="scroll-cue" aria-label="Scroll to read more">
+        <span>Scroll</span>
+        <span class="scroll-line" aria-hidden="true"></span>
+      </a>
+    </section>
+
+    <!-- 2. Short & Sweet Special Message -->
+    <section id="message" class="section letter-section">
+      <div class="container">
+        <div class="letter-paper reveal">
+          <div class="wax-seal" aria-hidden="true">
+            <span class="wax-heart">♥</span>
+          </div>
+          <p class="letter-eyebrow">Chapter I &middot; A Little Note</p>
+          <p class="salutation">My Dearest MissNepal,</p>
+          <div class="letter-body">
+            <p>My best moments of the past year all have you in them.</p>
+            <p>You make busy days softer, smiles brighter, and my heart fuller.</p>
+            <p>Thank you for being you—I’m so lucky to love you into 2027.</p>
+          </div>
+          <p class="letter-signoff">
+            Always,
+            <!-- Replace with your name if you'd like -->
+            <span class="signature">Forever Yours</span>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Personal Note: Busy Schedule & Australia ↔ Nepal Distance -->
+    <section id="distance" class="section distance-section">
+      <div class="container">
+        <header class="section-header reveal">
+          <p class="eyebrow">No Pressure, Only Love</p>
+          <h2 class="section-title">Across the Miles &amp; Busy Days</h2>
+          <p class="section-lead">
+            Different clocks, full schedules—same heart.
+          </p>
+        </header>
+
+        <!-- Time Zone Bridge: Nepal & Australia (~5 hrs apart) -->
+        <div class="timezone-card reveal">
+          <div class="tz-place">
+            <span class="tz-label">Nepal</span>
+            <span id="clock-nepal" class="tz-time">--:--</span>
+          </div>
+          <div class="tz-bridge" aria-hidden="true">
+            <span class="tz-line"></span>
+            <span class="tz-heart">♥</span>
+            <span class="tz-gap">~5 hrs apart</span>
+            <span class="tz-line"></span>
+          </div>
+          <div class="tz-place">
+            <span class="tz-label">Australia</span>
+            <span id="clock-australia" class="tz-time">--:--</span>
+          </div>
+        </div>
+
+        <!-- Two Clean Short Cards -->
+        <div class="schedule-grid">
+          <article class="schedule-card reveal">
+            <p class="schedule-tag">Your Day</p>
+            <h3>I’m So Proud of You</h3>
+            <ul class="timeline-list">
+              <li><span class="time-pill">Morning</span><span>College</span></li>
+              <li><span class="time-pill">9 AM – 4 PM</span><span>Office</span></li>
+              <li><span class="time-pill">Until 7 PM</span><span>Internship</span></li>
+            </ul>
+            <p class="schedule-note">Such a tiring day—please rest well first. 💗</p>
+          </article>
+
+          <article class="schedule-card reveal">
+            <p class="schedule-tag">My Day</p>
+            <h3>Zero Stress From Me</h3>
+            <ul class="timeline-list">
+              <li><span class="time-pill">12–14 hrs</span><span>Busy workdays</span></li>
+              <li><span class="time-pill">5 hrs gap</span><span>Australia &amp; Nepal</span></li>
+            </ul>
+            <p class="schedule-note">
+              Missing you stresses me out sometimes, yet I <strong>never</strong> want to give you any stress.
+            </p>
+          </article>
+        </div>
+
+        <!-- Tender Reassurance -->
+        <div class="wait-card reveal">
+          <span class="wait-heart" aria-hidden="true">💗</span>
+          <p class="wait-quote">
+            “Call me once you’re free—one day, one week, or even one month. I’ll happily wait.”
+          </p>
+          <p class="wait-sub">Take your time, Asmi. I’m right here cheering for you.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Our Beautiful Memories (Photo 2 — Keeping it clean with 2 photos total) -->
+    <section id="memories" class="section memories-section">
+      <div class="container">
+        <header class="section-header reveal">
+          <p class="eyebrow">Chapter II &middot; Under One Sky</p>
+          <h2 class="section-title">A Moment I Treasure</h2>
+          <p class="section-lead">Tap the photo to open its note.</p>
+        </header>
+
+        <!-- Photo 2: Replace images/memory-2.jpg with your second favourite photo -->
+        <div class="polaroid-grid single-memory">
+          <figure
+            class="polaroid polaroid-1 reveal"
+            tabindex="0"
+            role="button"
+            aria-label="Open memory: Under the same starry sky"
+            data-img="images/memory-2.jpg"
+            data-title="Under One Sky"
+            data-date="New Year's Eve"
+            data-caption="Miles apart right now, yet looking at the same stars—counting down to every New Year beside you."
+          >
+            <div class="polaroid-tape" aria-hidden="true"></div>
+            <div class="polaroid-frame">
+              <img src="images/memory-2.jpg" alt="Couple watching golden fireworks over a calm lake at night" loading="lazy" />
+            </div>
+            <figcaption>
+              <span class="polaroid-caption">Under the same starry sky</span>
+              <span class="polaroid-meta">Australia &amp; Nepal</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Reasons Why I Love You -->
+    <section id="reasons" class="section reasons-section">
+      <div class="container">
+        <header class="section-header reveal">
+          <p class="eyebrow">Chapter III &middot; Little Truths</p>
+          <h2 class="section-title">Reasons Why I am with you</h2>
+        </header>
+
+        <div class="reasons-grid">
+          <article class="reason-card reveal" tabindex="0">
+            <span class="reason-number">01</span>
+            <div class="reason-icon" aria-hidden="true">✦</div>
+            <h3>Your smile.</h3>
+            <p class="reason-note">Brightens even my longest days instantly.</p>
+          </article>
+
+          <article class="reason-card reveal" tabindex="0">
+            <span class="reason-number">02</span>
+            <div class="reason-icon" aria-hidden="true">♥</div>
+            <h3>Your beautiful heart.</h3>
+            <p class="reason-note">Kind, gentle, and endlessly strong.</p>
+          </article>
+
+          <article class="reason-card reveal" tabindex="0">
+            <span class="reason-number">03</span>
+            <div class="reason-icon" aria-hidden="true">✿</div>
+            <h3>The happiness you bring into my life.</h3>
+            <p class="reason-note">One call from you makes the miles disappear.</p>
+          </article>
+
+          <article class="reason-card reveal" tabindex="0">
+            <span class="reason-number">04</span>
+            <div class="reason-icon" aria-hidden="true">✧</div>
+            <h3>Simply being you.</h3>
+            <p class="reason-note">Everything that makes you my MissNepal.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. My Wishes for You -->
+    <section id="wishes" class="section wishes-section">
+      <div class="container">
+        <header class="section-header reveal">
+          <p class="eyebrow">Chapter IV &middot; For 2027</p>
+          <h2 class="section-title">My Wishes for You</h2>
+        </header>
+
+        <p class="wish-statement reveal">
+          May this year bring you <em>happiness</em>, <em>success</em>, <em>good health</em>, and <em>endless smiles</em>.
+        </p>
+
+        <div class="lantern-row reveal">
+          <div class="lantern-item">
+            <div class="lantern-orb" aria-hidden="true"><span class="lantern-flame"></span></div>
+            <span class="lantern-label">Happiness</span>
+          </div>
+          <div class="lantern-item">
+            <div class="lantern-orb" aria-hidden="true"><span class="lantern-flame"></span></div>
+            <span class="lantern-label">Success</span>
+          </div>
+          <div class="lantern-item">
+            <div class="lantern-orb" aria-hidden="true"><span class="lantern-flame"></span></div>
+            <span class="lantern-label">Good Health</span>
+          </div>
+          <div class="lantern-item">
+            <div class="lantern-orb" aria-hidden="true"><span class="lantern-flame"></span></div>
+            <span class="lantern-label">Endless Smiles</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. A Promise for the New Year -->
+    <section id="promise" class="section promise-section">
+      <div class="container">
+        <div class="promise-card reveal">
+          <p class="eyebrow">Chapter V &middot; Always</p>
+          <h2 class="promise-label">A Promise for the New Year</h2>
+          <div class="ornament-divider" aria-hidden="true">
+            <span></span><span class="ornament-heart">♥</span><span></span>
+          </div>
+          <blockquote class="promise-quote">
+            “No matter what this year brings, I promise to keep choosing you, loving you, and standing beside you.”
+          </blockquote>
+        </div>
+
+        <div class="musu-note reveal">
+          <span class="musu-tag">P.S.</span>
+          <p>If you agree, can I call you <strong>“musu”</strong>? I don’t even know why—I just really love calling you that. 🥰</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. A Romantic Ending -->
+    <section id="ending" class="section ending-section">
+      <div class="container ending-content reveal">
+        <p class="eyebrow">Forever &amp; Always</p>
+        <h2 class="ending-title">
+          New Year, New Memories,<br />
+          Same Love.<br />
+          <span class="script-accent">Forever Yours.</span> <span class="heart-beat" aria-label="heart">❤️</span>
+        </h2>
+        <p class="ending-whisper">Rest well, MissNepal. Call me whenever you’re free.</p>
+
+        <button type="button" id="celebrate-btn" class="btn-celebrate">
+          <span aria-hidden="true">✨</span>
+          Send Pink Hearts &amp; Sparkles
+        </button>
+
+        <p class="footer-note">Made for Asmi Nepal &middot; Australia &amp; Nepal &middot; 2027</p>
+      </div>
+    </section>
+  </main>
+
+  <!-- Memory Photo Lightbox -->
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightbox-title" hidden>
+    <div class="lightbox-backdrop"></div>
+    <div class="lightbox-content">
+      <button type="button" id="lightbox-close" class="lightbox-close" aria-label="Close memory">&times;</button>
+      <div class="lightbox-photo-wrap">
+        <img id="lightbox-img" src="" alt="" />
+      </div>
+      <div class="lightbox-text">
+        <p id="lightbox-date" class="lightbox-date"></p>
+        <h3 id="lightbox-title" class="lightbox-title"></h3>
+        <p id="lightbox-caption" class="lightbox-caption"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Subtle Floating Wish Toast -->
+  <div id="wish-toast" class="wish-toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
